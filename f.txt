@@ -1,2 +1,2 @@
-line1
+PROT2
 line2
