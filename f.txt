@@ -1,2 +1,2 @@
-PROT2
+RESOLVED
 line2
