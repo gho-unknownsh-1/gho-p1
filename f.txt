@@ -1,2 +1,2 @@
-SIDE2
+RESOLVED
 line2
